@@ -1,0 +1,6 @@
+[package]
+name = "ex01_messenger_mut_self"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]

@@ -1,0 +1,6 @@
+[package]
+name = "ex02_cycle_stack_overflow"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
