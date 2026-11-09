@@ -1,0 +1,6 @@
+[package]
+name = "ex03_search_case_insensitive_iter"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
