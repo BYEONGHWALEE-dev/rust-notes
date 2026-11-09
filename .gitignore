@@ -1,0 +1,6 @@
+target/
+.DS_Store
+# problems/를 rustc로 바로 컴파일하면 생기는 바이너리
+*/problems/*
+!*/problems/*.rs
+!*/problems/*.md
