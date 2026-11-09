@@ -1,0 +1,10 @@
+== FIFO ==
+A: response=0 turnaround=100
+B: response=100 turnaround=110
+C: response=110 turnaround=120
+avg response=70.00 avg turnaround=110.00
+== SJF ==
+B: response=0 turnaround=10
+C: response=10 turnaround=20
+A: response=20 turnaround=120
+avg response=10.00 avg turnaround=50.00

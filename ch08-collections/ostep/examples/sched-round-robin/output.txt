@@ -1,0 +1,18 @@
+RR quantum=1
+  avg response=1.00 avg turnaround=59.67 avg wait=19.67
+RR quantum=10
+  [  0,  10) A
+  [ 10,  20) B
+  [ 20,  30) C
+  [ 30,  40) A
+  [ 40,  50) A
+  [ 50,  60) A
+  [ 60,  70) A
+  [ 70,  80) A
+  [ 80,  90) A
+  [ 90, 100) A
+  [100, 110) A
+  [110, 120) A
+  avg response=10.00 avg turnaround=56.67 avg wait=16.67
+RR quantum=100
+  avg response=70.00 avg turnaround=110.00 avg wait=70.00

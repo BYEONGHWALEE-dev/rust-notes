@@ -1,0 +1,6 @@
+[package]
+name = "sched_stcf_arrivals"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]

@@ -1,0 +1,12 @@
+== SJF (non-preemptive) ==
+timeline: A[0,100) B[100,110) C[110,120)
+A: arrival=0 length=100 response=0 turnaround=100
+B: arrival=10 length=10 response=90 turnaround=100
+C: arrival=10 length=10 response=100 turnaround=110
+avg response=63.33 avg turnaround=103.33
+== STCF (preemptive) ==
+timeline: A[0,10) B[10,20) C[20,30) A[30,120)
+A: arrival=0 length=100 response=0 turnaround=120
+B: arrival=10 length=10 response=0 turnaround=10
+C: arrival=10 length=10 response=10 turnaround=20
+avg response=3.33 avg turnaround=50.00
