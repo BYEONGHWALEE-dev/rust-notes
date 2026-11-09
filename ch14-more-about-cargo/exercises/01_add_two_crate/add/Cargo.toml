@@ -1,0 +1,10 @@
+# 과제 01 — 14.3 카고 작업공간
+# 출발점: 책의 `add` 작업공간 (adder + add_one). rand 의존성은 넣지 않았다.
+# TODO: `add_two` 라이브러리 크레이트를 만들고 아래 members에 추가한다.
+
+[workspace]
+
+members = [
+    "adder",
+    "add_one",
+]
