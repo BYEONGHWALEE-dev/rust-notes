@@ -1,0 +1,3 @@
+turnaround (lower is better): avg=50.00 worst=A(120)
+response (lower is better): avg=3.33 worst=C(10)
+wait (lower is better): avg=10.00 worst=A(20)

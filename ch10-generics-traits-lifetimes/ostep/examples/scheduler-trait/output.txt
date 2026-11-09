@@ -1,0 +1,33 @@
+##### all arrive at 0
+== FIFO ==
+timeline: A[0,100) B[100,110) C[110,120)
+avg response=70.00 avg turnaround=110.00
+== SJF ==
+timeline: B[0,10) C[10,20) A[20,120)
+avg response=10.00 avg turnaround=50.00
+== STCF ==
+timeline: B[0,10) C[10,20) A[20,120)
+avg response=10.00 avg turnaround=50.00
+== RR(q=1) ==
+timeline: 31 segments
+avg response=1.00 avg turnaround=59.67
+== RR(q=10) ==
+timeline: A[0,10) B[10,20) C[20,30) A[30,120)
+avg response=10.00 avg turnaround=56.67
+##### B, C arrive at 10
+== FIFO ==
+timeline: A[0,100) B[100,110) C[110,120)
+avg response=63.33 avg turnaround=103.33
+== SJF ==
+timeline: A[0,100) B[100,110) C[110,120)
+avg response=63.33 avg turnaround=103.33
+== STCF ==
+timeline: A[0,10) B[10,20) C[20,30) A[30,120)
+avg response=3.33 avg turnaround=50.00
+== RR(q=1) ==
+timeline: 31 segments
+avg response=0.33 avg turnaround=59.00
+== RR(q=10) ==
+timeline: A[0,10) B[10,20) C[20,30) A[30,120)
+avg response=3.33 avg turnaround=50.00
+##### better turnaround on late arrivals: STCF
