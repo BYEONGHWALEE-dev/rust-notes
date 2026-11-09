@@ -1,0 +1,6 @@
+echo exit status: 0
+redirect_demo.out contains: hello from exec
+pipe result: 3
+ls success=false code=Some(1) stderr="ls: /no/such/dir: No such file or directory"
+
+(마지막 줄은 macOS 기준. Linux GNU ls는 code=Some(2), stderr="ls: cannot access '/no/such/dir': No such file or directory")

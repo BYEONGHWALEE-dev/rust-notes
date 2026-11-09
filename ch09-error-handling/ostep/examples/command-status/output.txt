@@ -1,0 +1,8 @@
+run sh ["-c", "exit 42"]
+  spawned sh as pid <매번 다름>
+  -> exited with code 42 (success=false)
+run sh ["-c", "kill -9 $$"]
+  spawned sh as pid <매번 다름>
+  -> killed by signal 9
+run no-such-program-xyz []
+  -> spawn failed: kind=NotFound raw_os_error=Some(2) msg="No such file or directory (os error 2)"

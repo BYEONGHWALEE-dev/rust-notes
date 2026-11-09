@@ -1,0 +1,4 @@
+readable: Ok("first")
+missing: Err kind=NotFound errno=Some(2) "No such file or directory (os error 2)"
+mode 000: Err kind=PermissionDenied errno=Some(13) "Permission denied (os error 13)"
+from_raw_os_error(2): kind=NotFound "No such file or directory (os error 2)"
