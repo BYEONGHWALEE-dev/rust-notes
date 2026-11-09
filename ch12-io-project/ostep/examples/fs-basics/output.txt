@@ -1,0 +1,14 @@
+read 5 -> "hello"
+seek 6 -> 6, read_to_string -> 6 bytes "world\n"
+read at EOF -> 0
+  metadata fsb_a.txt: len=12 nlink=1 ino=<매번 다름, 아래 세 줄은 같은 값>
+hard_link fsb_a.txt fsb_b.txt
+  metadata fsb_a.txt: len=12 nlink=2 ino=<같은 값>
+remove_file fsb_a.txt
+  metadata fsb_b.txt: len=12 nlink=1 ino=<같은 값>
+  fsb_b.txt still reads "hello world\n"
+remove_dir non-empty -> Err: Directory not empty (os error 66)
+read_dir fsb_dir -> ["x", "y"]
+remove_dir empty -> Ok
+
+(os error 번호는 macOS 기준 66. Linux는 39)

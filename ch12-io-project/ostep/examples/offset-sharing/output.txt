@@ -1,0 +1,4 @@
+open#1   read "ab" -> offset now 2
+open#2   read "ab" -> offset now 2
+clone    read "cd" -> offset now 4
+open#1   read "ef" -> offset now 6

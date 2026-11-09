@@ -1,0 +1,4 @@
+as_config.txt: ino=<N> content="version=1\n"
+as_config.txt: ino=<N과 다른 값> content="version=2\n"
+tmp left? false
+after crash before rename: "version=2\n"
