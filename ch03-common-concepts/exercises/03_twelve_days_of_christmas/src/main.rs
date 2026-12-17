@@ -15,4 +15,33 @@
 // 더 해 보기
 // - 둘째 날부터는 마지막 줄이 "And a partridge in a pear tree"가 되게 한다.
 
-fn main() {}
+use 
+
+fn main() {
+    
+    let first_lyrics: [&str; 2] = ["On the", "day of Christmas my true love sent to me"]
+    let next_lyrics: [&str: 12] = ["a partridge in a pear tree", "turtle doves", "French hens", 
+                                   "calling birds", "golden rings", "geese a-laying", "swans a-swimming", "maids a-milking", 
+                                   "ladies dancing", "lords a-leaping", "pipers piping", "drummers drumming"];
+
+    for i in (1..=12) {
+        println!("On the",)
+    }
+
+    fn get_new_lyrics_by_nums(num : u8) {
+        for i in (1..=num) {
+            if(num == 12) {
+                println!("{lyric}", next_lyrics[]);
+                break;
+            }
+
+            if(i == 1) {
+                println!("and {lyric}", next_lyrics[i - 1]);
+            } else if{
+                println!("{num} {lyric}\n", i, next_lyrics[i - 1]);
+            }
+        }
+    }
+
+
+}
