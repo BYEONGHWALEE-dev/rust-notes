@@ -3,7 +3,7 @@
 fn main() {
     let y = {
         let x = 3;
-        x + 1;
+        x + 1; // mut 가 아니라서 compile 이 안됨.
     };
 
     println!("y = {y}");

@@ -3,8 +3,8 @@
 fn main() {
     let x = 5;
     println!("x = {x}");
-    let x = x + 1;
+    let mut x = x + 1; // 변수 x 에 mut를 붙이면 문제가 생기지 않음.
     println!("x = {x}");
-    x = 7;
+    x = 7; // 이 줄에서 문제가 생김, 이유는 x 변수는 mut가 붙어있지 않음.
     println!("x = {x}");
 }
