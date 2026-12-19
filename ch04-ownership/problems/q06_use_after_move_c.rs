@@ -10,5 +10,5 @@ fn consume(s: String) {
 fn main() {
     let s = String::from("data");
     consume(s);
-    println!("main: {s}");
+    println!("main: {s}"); // 여기서 문제가 발생함 왜냐하면 s 는 함수 쪽으로 소유권이 넘어가고 스코프가 벗어나면서 없어짐. s 사용못해
 }
