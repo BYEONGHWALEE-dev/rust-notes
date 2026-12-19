@@ -5,11 +5,14 @@
 //   - concat(a, b): a 뒤에 b를 붙인 새 String. a, b는 빌리기만 한다(호출 뒤에도 a를 쓸 수 있어야 함).
 // 확인: rustc --edition 2021 q06_dup.rs && ./q06_dup   → "ok"
 fn dup(s: &str) -> String {
-    todo!()
+    let new_s = s;
+    new_s.to_string()
 }
 
 fn concat(a: &str, b: &str) -> String {
-    todo!()
+    let mut new_a = a.to_string();
+    new_a.push_str(b);
+    new_a
 }
 
 fn main() {
