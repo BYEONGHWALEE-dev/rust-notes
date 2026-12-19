@@ -20,6 +20,6 @@ fn main() {
 
     s.clear();
 
-    let word2 = first_word(&s);
+    let word2 = first_word(&s); // 여기서 문제가 발생한다. 왜냐하면 s 는 가변 참조를 사용 &s 에서 불변 참조를 사용하기 때문에 가변참조 사용법 칙을 어기게 되는셈.
     println!("[{word2}]");
 }
