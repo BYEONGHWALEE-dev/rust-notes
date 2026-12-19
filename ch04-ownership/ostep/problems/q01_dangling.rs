@@ -12,3 +12,5 @@ fn main() {
     }
     println!("{r}");
 }
+
+// Rust 는 컴파일이 되지 않는다. 이유는 Scope를 빠져나가면서 소유자인 Buf는 Drop(해지)가 되고 println!을 했을때 Dangling이 발생하기 때문에 컴파일할때 그냥 막아버림.
