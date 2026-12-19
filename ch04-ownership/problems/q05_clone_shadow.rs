@@ -3,13 +3,13 @@
 fn main() {
     let mut a = String::from("ab");
     let b = a.clone();
-    a.push_str("c");
-    let c = a;
-    let a = String::from("x");
+    a.push_str("c"); // abc
+    let c = a; // a 의 소유권이 c 로 넘어감
+    let a = String::from("x"); // a를 다시 선언
 
-    let t = (1, 2);
-    let u = t;
+    let t = (1, 2); // tuple 생성
+    let u = t; // tuple은 내부의 값에 따라 Copy가 다르다. 얘는 uszie 이기 때문에 스택에만 있음
 
-    println!("{a} {b} {c}");
-    println!("{} {}", t.0, u.1);
+    println!("{a} {b} {c}"); // x ab abc
+    println!("{} {}", t.0, u.1); // 1 2
 }
