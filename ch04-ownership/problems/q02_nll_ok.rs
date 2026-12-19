@@ -7,7 +7,7 @@ fn main() {
     let r2 = &s;
     println!("{r1} {r2}");
 
-    let r3 = &mut s;
+    let r3 = &mut s; // Write 가능한 참조자. 무조건 Read-Only 참조자가 존재해서는 안됨.
     r3.push_str(" world");
     println!("{r3}");
 
